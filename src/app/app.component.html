@@ -1,0 +1,104 @@
+<header class="site-header" id="topo">
+  <div class="header-blue">
+    <a class="brand" routerLink="/" aria-label="Página inicial da CODISE" (click)="closeMenu()">
+      <img src="assets/logo-codise-gerada.png" alt="CODISE Sergipe" />
+    </a>
+
+    <form class="search-form" role="search" (submit)="search($event)">
+      <label class="sr-only" for="searchInput">Pesquisar no site</label>
+      <input id="searchInput" type="search" placeholder="Pesquise aqui..." />
+      <button type="submit" aria-label="Pesquisar">&#128269;</button>
+    </form>
+
+    <div class="access-tools" aria-label="Acessibilidade">
+      <button type="button">a+</button>
+      <button type="button">a</button>
+      <button type="button">a-</button>
+    </div>
+
+    <button
+      class="theme-toggle"
+      type="button"
+      [attr.aria-label]="lightTheme() ? 'Alternar para tema escuro' : 'Alternar para tema claro'"
+      [attr.aria-pressed]="lightTheme()"
+      (click)="toggleTheme()"
+    >
+      <span class="theme-icon" aria-hidden="true">{{ lightTheme() ? "☀" : "☾" }}</span>
+    </button>
+
+    <button class="menu-toggle" type="button" [attr.aria-expanded]="menuOpen()" aria-controls="mainNav" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <nav id="mainNav" class="main-nav" [class.is-open]="menuOpen()" aria-label="Navegação principal">
+    <div class="nav-item">
+      <a routerLink="/" fragment="codise" (click)="closeMenu()">A CODISE</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="codise" (click)="closeMenu()">Quem somos</a>
+        <a routerLink="/" fragment="codise" (click)="closeMenu()">Diretoria</a>
+        <a routerLink="/" fragment="codise" (click)="closeMenu()">Planejamento</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/" fragment="investidor" (click)="closeMenu()">INVESTIDOR</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="investidor" (click)="closeMenu()">Atendimento</a>
+        <a routerLink="/" fragment="investidor" (click)="closeMenu()">Incentivos</a>
+        <a routerLink="/" fragment="investidor" (click)="closeMenu()">Projetos</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/" fragment="noticias" (click)="closeMenu()">NOTÍCIAS</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="noticias" (click)="closeMenu()">Institucional</a>
+        <a routerLink="/" fragment="noticias" (click)="closeMenu()">Eventos</a>
+        <a routerLink="/" fragment="noticias" (click)="closeMenu()">Comunicados</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/" fragment="servicos" (click)="closeMenu()">SERVIÇOS</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="servicos" (click)="closeMenu()">Processos</a>
+        <a routerLink="/" fragment="servicos" (click)="closeMenu()">Licitações</a>
+        <a routerLink="/" fragment="servicos" (click)="closeMenu()">Ouvidoria</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/transparencia" routerLinkActive="is-active" (click)="closeMenu()">TRANSPARÊNCIA</a>
+      <div class="submenu">
+        <a routerLink="/transparencia" (click)="closeMenu()">Portal da transparência</a>
+        <a routerLink="/documentos-transparencia" (click)="closeMenu()">Documentos</a>
+        <a routerLink="/documentos-transparencia" fragment="contratos" (click)="closeMenu()">Contratos</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/" fragment="sergipe" (click)="closeMenu()">SERGIPE</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="sergipe" (click)="closeMenu()">Logística</a>
+        <a routerLink="/" fragment="sergipe" (click)="closeMenu()">Distritos</a>
+        <a routerLink="/" fragment="sergipe" (click)="closeMenu()">Oportunidades</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/" fragment="contato" (click)="closeMenu()">CONTATO</a>
+      <div class="submenu">
+        <a routerLink="/" fragment="contato" (click)="closeMenu()">Telefones</a>
+        <a routerLink="/" fragment="contato" (click)="closeMenu()">Endereço</a>
+        <a routerLink="/" fragment="contato" (click)="closeMenu()">Fale conosco</a>
+      </div>
+    </div>
+    <div class="nav-item">
+      <a routerLink="/admin" routerLinkActive="is-active" (click)="closeMenu()">CMS</a>
+    </div>
+  </nav>
+</header>
+
+<router-outlet></router-outlet>
+
+<footer class="site-footer">
+  <a class="back-top" href="#topo">Voltar ao topo da página</a>
+  <p>CODISE Sergipe © 2026. Todos os direitos reservados.</p>
+</footer>
