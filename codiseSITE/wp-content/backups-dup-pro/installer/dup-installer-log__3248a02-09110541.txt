@@ -1,0 +1,408 @@
+********************************************************************************
+* DUPLICATOR-PRO: Install-Log
+* STEP-1 START @ 01:10:38
+* VERSION: 3.8.2.2
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+PHP:		7.3.5 | SAPI: apache2handler
+PHP MEMORY:	4294967296 | SUHOSIN: disabled
+SERVER:		Apache/2.4.6 (CentOS) PHP/7.3.5
+DOC ROOT:	/var/www/html
+DOC ROOT 755:	true
+LOG FILE 644:	true
+REQUEST URL:	http://codise-v018.codise.gov-se/dup-installer/main.installer.php
+SAFE MODE :	0
+
+--------------------------------------
+ARCHIVE SETUP
+--------------------------------------
+NAME:	20190509_portalcodise_3248a02873a181833864_20190509110541_archive.zip
+SIZE:	103.87MB
+
+>>> Starting ZipArchive Chunking Unzip
+archive offset 0
+*** PHP Warning Message: ZipArchive::extractTo(/var/www/html/index.php): failed to open stream: Permission denied (Code: 2, line 228 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+FILE EXTRACION ERROR: index.php
+Archive just got done processing last file in list of 12679
+Expected total archive extract time: 0.95844211397791
+Total extraction elapsed time until now: 0.95844211397791
+Resetting permissions
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/teste.html failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/assa failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 460 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/asdfghjk failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 460 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.cache failed
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 460 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.cache/abrt failed
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.cache/abrt/lastnotification failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/fghjklç failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/index.php failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/20190509_portalcodise_3248a02873a181833864_20190509110541_archive.zip failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 460 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.config failed
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 460 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.config/abrt failed
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/installer.php failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+*** PHP Warning Message: chmod(): Operation not permitted (Code: 2, line 453 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+Permissions setting on /var/www/html/.bash_history failed
+*** PHP Warning Message: touch(): Utime failed: Permission denied (Code: 2, line 469 in /var/www/html/dup-installer/ctrls/ctrl.s1.extraction.php)
+
+WEB SERVER CONFIGURATION FILE STATUS:
+- .htaccess file was not reset or backed up.
+- .user.ini file was not reset or backed up.
+- web.config file was not reset or backed up.
+
+STEP-1 COMPLETE @ 01:10:40 - RUNTIME: 2.2578 sec.
+
+
+
+********************************************************************************
+* DUPLICATOR PRO INSTALL-LOG
+* STEP-2 START @ 01:12:40
+* NOTICE: Do NOT post to public sites or forums!!
+********************************************************************************
+--------------------------------------
+DATABASE-ENVIRONMENT
+--------------------------------------
+MYSQL VERSION:	This Server: 8.0.16 -- Build Server: 5.6.40
+FILE SIZE:	dup-database__3248a02-09110541.sql (7.62MB) - installer-data.sql (0B)
+TIMEOUT:	5000
+MAXPACK:	67108864
+SQLMODE-GLOBAL:	ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+SQLMODE-SESSION:NO_AUTO_VALUE_ON_ZERO
+NEW SQL FILE:	[/var/www/html/dup-installer/dup-installer-data__3248a02-09110541.sql]
+COLLATE FB:	Off
+DB CHUNKING:	disabled
+DB VIEWS:	enabled
+DB PROCEDURES:	enabled
+*** PHP Warning Message: count(): Parameter must be an array or an object that implements Countable (Code: 2, line 711 in /var/www/html/dup-installer/ctrls/ctrl.s2.dbinstall.php)
+--------------------------------------
+DATABASE RESULTS
+--------------------------------------
+Starting Cleanup Routine...
+Cleanup Routine Complete
+ERRORS FOUND:	0
+DROPPED TABLES:	0
+RENAMED TABLES:	0
+QUERIES RAN:	58
+
+wpkr_commentmeta: (0)
+wpkr_comments: (1)
+wpkr_duplicator_pro_entities: (5)
+wpkr_duplicator_pro_packages: (0)
+wpkr_gf_draft_submissions: (0)
+wpkr_gf_entry: (0)
+wpkr_gf_entry_meta: (0)
+wpkr_gf_entry_notes: (0)
+wpkr_gf_form: (1)
+wpkr_gf_form_meta: (1)
+wpkr_gf_form_revisions: (0)
+wpkr_gf_form_view: (3)
+wpkr_links: (0)
+wpkr_options: (355)
+wpkr_postmeta: (2781)
+wpkr_posts: (870)
+wpkr_term_relationships: (113)
+wpkr_term_taxonomy: (10)
+wpkr_termmeta: (1)
+wpkr_terms: (10)
+wpkr_usermeta: (32)
+wpkr_users: (1)
+Removed '128' cache/transient rows
+
+INSERT DATA RUNTIME: 2.1584 sec.
+STEP-2 COMPLETE @ 01:12:42 - RUNTIME: 2.1663 sec.
+
+
+
+********************************************************************************
+DUPLICATOR PRO INSTALL-LOG
+STEP-3 START @ 01:13:52
+NOTICE: Do NOT post to public sites or forums
+********************************************************************************
+CHARSET SERVER:	utf8mb4
+CHARSET CLIENT:	utf8
+
+********************************************************************************
+OPTIONS:
+postguid:	0
+fullsearch:	0
+replace_mode:	legacy
+ssl_admin:	
+auth_keys_and_salts:	
+cache_wp:	
+cache_path:	
+empty_schedule_storage:	1
+replace_mode:	legacy
+remove_redundant:	0
+wp_debug:	0
+wp_debug_log:	0
+exe_safe_mode:	0
+cross_search:	
+replace_mail:	
+********************************************************************************
+
+--------------------------------------
+SERIALIZER ENGINE
+[*] scan every column
+[~] scan only text columns
+[^] no searchable columns
+--------------------------------------
+SUBSITE ID :"-1"
+MU MODE :"0"
+ACTION MU MODE :"-1"
+REPLACE MODE :"legacy"
+wpkr_commentmeta^ (0)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_comments~ (1)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_duplicator_pro_entities~ (5)
+wpkr_duplicator_pro_packages^ (0)
+wpkr_gf_draft_submissions^ (0)
+wpkr_gf_entry^ (0)
+wpkr_gf_entry_meta^ (0)
+wpkr_gf_entry_notes^ (0)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_gf_form~ (1)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_gf_form_meta~ (1)
+wpkr_gf_form_revisions^ (0)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_gf_form_view~ (3)
+wpkr_links^ (0)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_options~ (355)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_postmeta~ (2781)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_posts~ (870)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_term_relationships~ (113)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_term_taxonomy~ (10)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_termmeta~ (1)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_terms~ (10)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_usermeta~ (32)
+Search  1:"/home/digamais/public_html/codise/" ==============> "/var/www/html/"
+Search  2:"\/home\/digamais\/public_html\/codise\/" =========> "\/var\/www\/html\/"
+Search  3:"%2Fhome%2Fdigamais%2Fpublic_html%2Fcodise%2F" ====> "%2Fvar%2Fwww%2Fhtml%2F"
+Search  4:"\home\digamais\public_html\codise" ===============> "/var/www/html"
+Search  5:"\\home\\digamais\\public_html\\codise" ===========> "\/var\/www\/html"
+Search  6:"%5Chome%5Cdigamais%5Cpublic_html%5Ccodise" =======> "%2Fvar%2Fwww%2Fhtml"
+Search  7:"//codise.digamais.com" ===========================> "//codise-v018.codise.gov-se"
+Search  8:"\/\/codise.digamais.com" =========================> "\/\/codise-v018.codise.gov-se"
+Search  9:"%2F%2Fcodise.digamais.com" =======================> "%2F%2Fcodise-v018.codise.gov-se"
+Search 10:"https://codise-v018.codise.gov-se" ===============> "http://codise-v018.codise.gov-se"
+Search 11:"https:\/\/codise-v018.codise.gov-se" =============> "http:\/\/codise-v018.codise.gov-se"
+Search 12:"https%3A%2F%2Fcodise-v018.codise.gov-se" =========> "http%3A%2F%2Fcodise-v018.codise.gov-se"
+-----------------
+wpkr_users~ (1)
+--------------------------------------
+SCANNED:	Tables:22 	|	 Rows:4184 	|	 Cells:33191 
+UPDATED:	Tables:1 	|	 Rows:878 	|	 Cells:1093 
+ERRORS:		0 
+RUNTIME:	0.585300 sec
+
+====================================
+CONFIGURATION FILE UPDATES:
+====================================
+
+UPDATED WP-CONFIG ARK FILE:
+ - 'dup-wp-config-arc__[HASH].txt'
+SETTING WP DEBUG CONFIG constants
+
+WEB SERVER CONFIGURATION FILE UPDATED:
+- Preparing .htaccess file with basic setup.
+- Successfully updated the .htaccess file setting.
+
+====================================
+GENERAL UPDATES & CLEANUP:
+====================================
+
+- Removed '0' schedule storage items
+
+====================================
+NOTICES
+====================================
+
+No General Notices Found
+
+
+STEP-3 COMPLETE @ 01:13:53 - RUNTIME: 0.6178 sec. 
+
+

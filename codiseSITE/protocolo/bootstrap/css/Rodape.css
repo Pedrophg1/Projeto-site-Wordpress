@@ -1,0 +1,31 @@
+﻿html{
+    position:relative;
+ 
+}
+body {
+    margin-bottom: 1px;
+    min-height: 100%;
+}
+footer {
+    color: #666;
+    background: #e7e7e7;
+    padding: 10px 10px 10px 10px;
+    position: relative;
+    bottom: 0;
+    min-height: 65px;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+
+
+
+footer a {
+    color: #999;
+}
+
+footer a:hover {
+    color: #efefef;
+}
+
+
