@@ -1,0 +1,7 @@
+wp-content/uploads/
+codise.tar.gz
+
+# Local runtime/cache files
+.cache/
+*.log
+wp-content/debug.log
