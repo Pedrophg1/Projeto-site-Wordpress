@@ -60,7 +60,7 @@ if ( 'transparencia' === $kind || $transparency_category ) {
 			}
 
 			if ( 'transparencia' === $kind ) {
-				codise_local_transparency_tree( get_the_ID() );
+				codise_local_transparency_reference_sections();
 			} elseif ( $transparency_category ) {
 				codise_local_child_page_cards( get_the_ID(), 'Subpaginas deste grupo' );
 				codise_local_transparency_documents( $transparency_category );

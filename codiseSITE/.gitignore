@@ -7,3 +7,7 @@ sitecodiseatualizado/
 .cache/
 *.log
 wp-content/debug.log
+
+# Local database dumps
+portal_codise.sql
+*.sql

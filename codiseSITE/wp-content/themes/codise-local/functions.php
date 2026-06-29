@@ -827,6 +827,131 @@ function codise_local_transparency_documents( $only_category = '' ) {
 	<?php
 }
 
+function codise_local_transparency_reference_sections() {
+	$sections = array(
+		array(
+			'title' => 'Acesso a informacao',
+			'intro' => 'Canais de consulta, atendimento e acompanhamento das solicitacoes publicas.',
+			'items' => array(
+				array( 'title' => 'Acompanhamento de solicitacao', 'text' => 'Consulta publica de protocolos e demandas.', 'href' => 'http://edocsergipe.se.gov.br/consultapublica/' ),
+				array( 'title' => 'Ouvidoria / E-SIC', 'text' => 'Registro e acompanhamento pelo canal oficial do Estado.', 'href' => 'https://www.ouvidoria.se.gov.br/index' ),
+				array( 'title' => 'SIC Presencial', 'text' => 'Orientacoes para atendimento presencial ao cidadao.', 'href' => codise_local_page_by_path( 'sic-presencial' ) ),
+				array( 'title' => 'Relatorios Estatisticos do e-SIC', 'text' => 'Indicadores e estatisticas de acesso a informacao.', 'href' => codise_local_page_by_path( 'relatorio-estatistico-do-e-sic' ) ),
+				array( 'title' => 'Perguntas Frequentes', 'text' => 'Duvidas recorrentes sobre servicos e transparencia.', 'href' => codise_local_page_by_path( 'perguntas-frequentes' ) ),
+			),
+		),
+		array(
+			'title' => 'Institucional e governanca',
+			'intro' => 'Documentos institucionais, conselhos, normas internas e estrutura administrativa.',
+			'items' => array(
+				array( 'title' => 'Atos Normativos e Portarias', 'text' => 'Normas, portarias e atos administrativos.', 'href' => codise_local_page_by_path( 'atos-normativos' ) ),
+				array( 'title' => 'Carta Anual de Politicas Publicas e Governanca', 'text' => 'Diretrizes anuais de governanca corporativa.', 'href' => codise_local_page_by_path( 'carta-anual-politicas-publicas' ) ),
+				array( 'title' => 'Carta de Servicos ao Cidadao', 'text' => 'Servicos oferecidos e orientacoes ao cidadao.', 'href' => codise_local_page_by_path( 'carta-servicos-ao-cidadao' ) ),
+				array( 'title' => 'Conselhos de Administracao e Fiscal', 'text' => 'Composicao dos conselhos e registros relacionados.', 'href' => codise_local_page_by_path( 'conselhos-e-governanca' ) ),
+				array( 'title' => 'Convocacoes de Assembleias Gerais', 'text' => 'Editais e registros das assembleias.', 'href' => codise_local_page_by_path( 'convocacao-da-assembleia-geral-ordinaria' ) ),
+				array( 'title' => 'Estrutura Administrativa', 'text' => 'Organizacao administrativa da CODISE.', 'href' => codise_local_page_by_path( 'estrutura-administrativa' ) ),
+				array( 'title' => 'Registro de competencias por setor', 'text' => 'Competencias e atribuicoes por unidade.', 'href' => codise_local_page_by_path( 'competencias' ) ),
+				array( 'title' => 'Estatuto Social', 'text' => 'Documento societario vigente da companhia.', 'href' => 'https://codise.se.gov.br/wp-content/uploads/2025/08/ESTATUTO-SOCIAL-JUNTA.pdf' ),
+				array( 'title' => 'LGPD', 'text' => 'Informacoes sobre protecao de dados pessoais.', 'href' => codise_local_page_by_path( 'lgpd' ) ),
+			),
+		),
+		array(
+			'title' => 'Licitacoes, contratos e convenios',
+			'intro' => 'Contratacoes, fiscais, convenios, termos e documentos de cooperacao.',
+			'items' => array(
+				array( 'title' => 'Licitacoes', 'text' => 'Consulta aos processos licitatorios.', 'href' => codise_local_page_by_path( 'licitacoes' ) ),
+				array( 'title' => 'Contratos em vigor', 'text' => 'Contratos administrativos e documentos relacionados.', 'href' => codise_local_page_by_path( 'consulta-de-licitacoes' ) ),
+				array( 'title' => 'Fiscais de Contrato', 'text' => 'Relacao de fiscais responsaveis pelos contratos.', 'href' => codise_local_page_by_path( 'fiscais-de-contrato' ) ),
+				array( 'title' => 'Convenios', 'text' => 'Convenios e instrumentos de parceria.', 'href' => codise_local_page_by_path( 'convenios' ) ),
+				array( 'title' => 'Termos de Anuencia e de Adesao', 'text' => 'Termos publicados pela CODISE.', 'href' => codise_local_page_by_path( 'termos-de-anuencia' ) ),
+				array( 'title' => 'Cooperacao Tecnica', 'text' => 'Termos e documentos de cooperacao tecnica.', 'href' => 'https://codise.se.gov.br/wp-content/uploads/2026/03/TERMO-DE-COOPERACAO-TECNICA-N-012026.pdf' ),
+			),
+		),
+		array(
+			'title' => 'Despesas',
+			'intro' => 'Consultas de despesas, pagamentos, diarias, passagens e demais registros financeiros.',
+			'items' => array(
+				array( 'title' => 'Diarias e Passagens', 'text' => 'Registros de deslocamentos, diarias e passagens.', 'href' => codise_local_page_by_path( 'passagens-e-diarias' ) ),
+				array( 'title' => 'Jetons', 'text' => 'Relacao de jetons e pagamentos aos conselhos.', 'href' => codise_local_page_by_path( 'relacao-de-jetons' ) ),
+				array( 'title' => 'Ordem Cronologica dos Pagamentos', 'text' => 'Consulta no Portal da Transparencia de Sergipe.', 'href' => 'https://www.transparencia.se.gov.br/Despesas/Pagamento?ano=2026&mes=5&orgao=193011&orgaoLabel=CODISE+-+COMPANHIA+DE+DESENVOLVIMENTO+ECONOMICO+DE+SERGIPE' ),
+				array( 'title' => 'Empenhos e Pagamentos', 'text' => 'Consulta de empenhos e pagamentos da CODISE.', 'href' => 'https://www.transparencia.se.gov.br/Despesas/Empenho?ano=2026&mes=5&orgao=193011' ),
+				array( 'title' => 'Despesas por Classificacao Orcamentaria', 'text' => 'Consulta por classificacao orcamentaria.', 'href' => 'https://www.transparencia.se.gov.br/Despesas/ClassificacaoOrcamentaria' ),
+				array( 'title' => 'Outras Informacoes de Despesa', 'text' => 'Demais consultas de despesa no portal estadual.', 'href' => 'https://www.transparencia.se.gov.br/Despesas' ),
+			),
+		),
+		array(
+			'title' => 'Pessoal',
+			'intro' => 'Folha, cargos, salarios, estagiarios, concursos e informacoes funcionais.',
+			'items' => array(
+				array( 'title' => 'Carga Horaria', 'text' => 'Documento de carga horaria dos empregados.', 'href' => 'https://codise.se.gov.br/wp-content/uploads/2023/04/Carga-horaria-2023.pdf' ),
+				array( 'title' => 'Classificacao de cargos e salarios', 'text' => 'Cargos ocupados, vagos e referencias salariais.', 'href' => codise_local_page_by_path( 'classificacao-de-cargos-e-salarios' ) ),
+				array( 'title' => 'Estrutura de Vencimentos de Cargos', 'text' => 'Consulta de remuneracao no portal estadual.', 'href' => 'https://www.transparencia.se.gov.br/RecursosHumanos/RemuneracaoServidoresAtivos?ano=2026&mes=5&orgao=197' ),
+				array( 'title' => 'Folha de Pagamento', 'text' => 'Consulta da folha de pagamento no portal estadual.', 'href' => 'https://www.transparencia.se.gov.br/RecursosHumanos/RemuneracaoServidoresAtivos' ),
+				array( 'title' => 'Tabela de empregos publicos em comissao', 'text' => 'Empregos publicos em comissao da CODISE.', 'href' => codise_local_page_by_path( 'tabela-de-empregos-publicos-em-comissao-da-codise' ) ),
+				array( 'title' => 'Tabela de Funcoes Gratificadas', 'text' => 'Funcoes gratificadas da CODISE.', 'href' => codise_local_page_by_path( 'tabela-de-funcoes-gratificadas-da-codise' ) ),
+				array( 'title' => 'Tabela Salarial da Codise', 'text' => 'Tabela salarial publicada pela companhia.', 'href' => codise_local_page_by_path( 'tabela-salarial-da-codise' ) ),
+				array( 'title' => 'Quitacao da Folha de Pagamento', 'text' => 'Comprovantes de quitacao da folha.', 'href' => codise_local_page_by_path( 'quitacao-da-folha-de-pagamento-2' ) ),
+				array( 'title' => 'Concursos', 'text' => 'Informacoes sobre concursos e selecoes.', 'href' => codise_local_page_by_path( 'concursos' ) ),
+				array( 'title' => 'Estagiarios', 'text' => 'Dados e documentos referentes a estagiarios.', 'href' => codise_local_page_by_path( 'estagiarios' ) ),
+				array( 'title' => 'Declaracao de igualdade salarial', 'text' => 'Declaracao de igualdade salarial publicada.', 'href' => codise_local_page_by_path( 'declaracao-de-igualdade-salarial' ) ),
+				array( 'title' => 'Relatorio de Transparencia e Igualdade Salarial', 'text' => 'Relatorios de transparencia salarial.', 'href' => codise_local_page_by_path( 'relatorio-transparencia-igualdadesalarial' ) ),
+			),
+		),
+		array(
+			'title' => 'Receita e planejamento',
+			'intro' => 'Planejamento governamental, receitas previstas, executadas e demonstrativos.',
+			'items' => array(
+				array( 'title' => 'PPA', 'text' => 'Plano Plurianual.', 'href' => codise_local_page_by_path( 'ppa' ) ),
+				array( 'title' => 'LDO', 'text' => 'Lei de Diretrizes Orcamentarias.', 'href' => codise_local_page_by_path( 'ld' ) ),
+				array( 'title' => 'LOA', 'text' => 'Receita prevista e Lei Orcamentaria Anual.', 'href' => codise_local_page_by_path( 'receita-prevista' ) ),
+				array( 'title' => 'Receita Executada', 'text' => 'Registros de execucao da receita.', 'href' => codise_local_page_by_path( 'receita-executada' ) ),
+				array( 'title' => 'Receita Mensal', 'text' => 'Consulta mensal no Portal da Transparencia.', 'href' => 'https://www.transparencia.se.gov.br/Receitas/Prevista?ano=2026&mes=5&orgao=193011' ),
+			),
+		),
+		array(
+			'title' => 'Relatorios e contas',
+			'intro' => 'Balancetes, prestacao de contas e relatorios fiscais e orcamentarios.',
+			'items' => array(
+				array( 'title' => 'Balancetes Mensais', 'text' => 'Balancetes e demonstrativos contabeis mensais.', 'href' => codise_local_page_by_path( 'balancetes-mensais' ) ),
+				array( 'title' => 'Composicao do Capital Social da Codise', 'text' => 'Documento de composicao do capital social.', 'href' => 'https://codise.se.gov.br/wp-content/uploads/2021/07/Composicao-do-Capital-Social-Codise-2020.pdf' ),
+				array( 'title' => 'Prestacao de Contas Anual', 'text' => 'Planos, gestao e prestacao anual de contas.', 'href' => codise_local_page_by_path( 'plano-gestao-contas' ) ),
+				array( 'title' => 'Relatorio Gestao Fiscal', 'text' => 'Relatorios de gestao fiscal.', 'href' => codise_local_page_by_path( 'relatorio-gestao-fiscal' ) ),
+				array( 'title' => 'Relatorio Resumido da Execucao Orcamentaria', 'text' => 'RREO e demonstrativos relacionados.', 'href' => codise_local_page_by_path( 'relatorio-resumido-da-execucao-orcamentaria' ) ),
+				array( 'title' => 'Redes Sociais', 'text' => 'Canal institucional no Instagram.', 'href' => 'https://www.instagram.com/codise.se/' ),
+			),
+		),
+	);
+	?>
+	<div class="section-title codise-subtitle">
+		<span>Transparencia</span>
+		<h2>Informacoes publicas por assunto</h2>
+		<p>Conteudo reorganizado a partir da pagina atualizada da CODISE, mantendo o layout local e os acessos principais da area de transparencia.</p>
+	</div>
+	<div class="codise-transparency-directory">
+		<?php foreach ( $sections as $section_index => $section ) : ?>
+			<section class="codise-transparency-group" data-search-item>
+				<div class="codise-transparency-heading">
+					<span><?php echo esc_html( str_pad( (string) ( $section_index + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
+					<div>
+						<h3><?php echo esc_html( $section['title'] ); ?></h3>
+						<p><?php echo esc_html( $section['intro'] ); ?></p>
+					</div>
+				</div>
+				<div class="codise-transparency-links">
+					<?php foreach ( $section['items'] as $item_index => $item ) : ?>
+						<a href="<?php echo esc_url( $item['href'] ); ?>" data-search-item>
+							<span><?php echo esc_html( str_pad( (string) ( $item_index + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
+							<strong><?php echo esc_html( $item['title'] ); ?></strong>
+							<small><?php echo esc_html( $item['text'] ); ?></small>
+						</a>
+					<?php endforeach; ?>
+				</div>
+			</section>
+		<?php endforeach; ?>
+	</div>
+	<?php
+}
+
 function codise_local_transparency_category_from_slug( $slug ) {
 	$map = array(
 		'atos-normativos' => 'atos-normativos',
