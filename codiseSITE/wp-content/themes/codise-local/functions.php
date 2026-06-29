@@ -27,41 +27,78 @@ add_action( 'wp_enqueue_scripts', 'codise_local_enqueue_assets' );
 add_theme_support( 'title-tag' );
 add_theme_support( 'post-thumbnails' );
 
+function codise_local_last_updated_date_shortcode( $atts ) {
+	$modified_time = get_lastpostmodified();
+
+	if ( ! $modified_time ) {
+		return '';
+	}
+
+	return date( 'd/m/Y \a\s H:i', strtotime( $modified_time ) - ( 3 * HOUR_IN_SECONDS ) );
+}
+add_shortcode( 'data-atualizada', 'codise_local_last_updated_date_shortcode' );
+
+function codise_local_licitacoes_lista_shortcode() {
+	$url = site_url( '/publicacoes/licitacoes_consultas.php' );
+	$response = wp_remote_get( $url, array( 'timeout' => 15 ) );
+
+	if ( is_wp_error( $response ) ) {
+		return '<p>Nao foi possivel carregar a lista de licitacoes. <a href="' . esc_url( $url ) . '">Acesse o sistema de licitacoes</a>.</p>';
+	}
+
+	$body = wp_remote_retrieve_body( $response );
+	if ( ! $body ) {
+		return '<p>Nao ha licitacoes disponiveis para exibicao no momento. <a href="' . esc_url( $url ) . '">Acesse o sistema de licitacoes</a>.</p>';
+	}
+
+	return '<div class="licitacoes-sistema">' . $body . '</div>';
+}
+add_shortcode( 'licitacoes_lista', 'codise_local_licitacoes_lista_shortcode' );
+
 function codise_local_header() {
 	$nav = array(
 		array(
 			'label' => 'A CODISE',
 			'href'  => home_url( '/a-codise/' ),
 			'items' => array(
-				array( 'label' => 'Historia', 'href' => home_url( '/historia/' ) ),
-				array( 'label' => 'Missao e visao', 'href' => home_url( '/missao-e-visao/' ) ),
-				array( 'label' => 'Estrutura administrativa', 'href' => home_url( '/estrutura-administrativa/' ) ),
+				array( 'label' => 'Historia', 'href' => codise_local_page_by_path( 'historia' ) ),
+				array( 'label' => 'Missao e visao', 'href' => codise_local_page_by_path( 'missao-e-visao' ) ),
+				array( 'label' => 'Estrutura administrativa', 'href' => codise_local_page_by_path( 'estrutura-administrativa' ) ),
 			),
 		),
 		array(
 			'label' => 'INVESTIDOR',
 			'href'  => home_url( '/apoio-ao-investidor/' ),
 			'items' => array(
-				array( 'label' => 'Por que investir', 'href' => home_url( '/por-que-investir-em-sergipe/' ) ),
-				array( 'label' => 'Areas de investimento', 'href' => home_url( '/setores-economicos/' ) ),
-				array( 'label' => 'Infraestrutura', 'href' => home_url( '/infraestrutura/' ) ),
+				array( 'label' => 'Por que investir', 'href' => codise_local_page_by_path( 'por-que-investir-em-sergipe' ) ),
+				array( 'label' => 'Areas de investimento', 'href' => codise_local_page_by_path( 'setores-economicos' ) ),
+				array( 'label' => 'Infraestrutura', 'href' => codise_local_page_by_path( 'infraestrutura' ) ),
+			),
+		),
+		array(
+			'label' => 'NOTICIAS',
+			'href'  => home_url( '/noticias/' ),
+			'items' => array(
+				array( 'label' => 'Todas as noticias', 'href' => home_url( '/noticias/' ) ),
+				array( 'label' => 'Destaques', 'href' => home_url( '/noticias/?categoria=destaque' ) ),
+				array( 'label' => 'Curriculos', 'href' => home_url( '/noticias/?categoria=curriculos' ) ),
 			),
 		),
 		array(
 			'label' => 'TRANSPARENCIA',
 			'href'  => home_url( '/transparencia/' ),
 			'items' => array(
-				array( 'label' => 'Atos normativos', 'href' => home_url( '/atos-normativos/' ) ),
-				array( 'label' => 'Balancetes', 'href' => home_url( '/balancetes-mensais/' ) ),
-				array( 'label' => 'SIC presencial', 'href' => home_url( '/sic-presencial/' ) ),
+				array( 'label' => 'Atos normativos', 'href' => codise_local_page_by_path( 'atos-normativos' ) ),
+				array( 'label' => 'Balancetes', 'href' => codise_local_page_by_path( 'balancetes-mensais' ) ),
+				array( 'label' => 'Relatorios e SIC', 'href' => codise_local_page_by_path( 'relatorio-resumido-da-execucao-orcamentaria' ) ),
 			),
 		),
 		array(
 			'label' => 'LICITACOES',
 			'href'  => home_url( '/licitacoes/' ),
 			'items' => array(
-				array( 'label' => 'Consulta', 'href' => home_url( '/consulta-de-licitacoes/' ) ),
-				array( 'label' => 'Inexigibilidades', 'href' => home_url( '/inexigibilidades/' ) ),
+				array( 'label' => 'Consulta', 'href' => codise_local_page_by_path( 'consulta-de-licitacoes' ) ),
+				array( 'label' => 'Inexigibilidades', 'href' => codise_local_page_by_path( 'inexigibilidades' ) ),
 				array( 'label' => 'Documentos', 'href' => home_url( '/licitacoes/#documentos' ) ),
 			),
 		),
@@ -78,9 +115,9 @@ function codise_local_header() {
 			'label' => 'SERVICOS',
 			'href'  => home_url( '/servicos/' ),
 			'items' => array(
-				array( 'label' => 'Fale conosco', 'href' => home_url( '/fale-conosco/' ) ),
-				array( 'label' => 'Perguntas frequentes', 'href' => home_url( '/perguntas-frequentes/' ) ),
-				array( 'label' => 'Acompanhamento', 'href' => home_url( '/acompanhamento-de-solicitacao/' ) ),
+				array( 'label' => 'Fale conosco', 'href' => codise_local_page_by_path( 'fale-conosco' ) ),
+				array( 'label' => 'Perguntas frequentes', 'href' => codise_local_page_by_path( 'perguntas-frequentes' ) ),
+				array( 'label' => 'Acompanhamento', 'href' => codise_local_page_by_path( 'acompanhamento-de-solicitacao' ) ),
 			),
 		),
 	);
@@ -244,6 +281,17 @@ function codise_local_post_image_url( $post_id = 0, $size = 'large' ) {
 	return site_url( '/wp-content/uploads/2019/01/04122018-Visita-Governador-Hydra-940x400.jpeg' );
 }
 
+function codise_local_prepare_legacy_content( $content ) {
+	$content = preg_replace( '/<span[^>]*class=["\']mce_SELRES_start["\'][^>]*>.*?<\/span>/is', '', (string) $content );
+	$content = preg_replace( '/\[\/?fusion[^\]]*\]/i', '', $content );
+	$content = preg_replace( '/\[\/?(?:one|two|three|four|five|six)_[^\]]*\]/i', '', $content );
+	$content = preg_replace( '/\[[a-z0-9_-]+(?:\s+[^\]]*)?\]\s*\[\/[a-z0-9_-]+\]/i', '', $content );
+	$content = str_replace( array( "\r\n", "\r" ), "\n", $content );
+	$content = preg_replace( "/\n{3,}/", "\n\n", $content );
+
+	return trim( $content );
+}
+
 function codise_local_cards( $items ) {
 	?>
 	<div class="codise-card-grid">
@@ -256,6 +304,178 @@ function codise_local_cards( $items ) {
 		<?php endforeach; ?>
 	</div>
 	<?php
+}
+
+function codise_local_child_page_cards( $parent_id, $title = 'Paginas relacionadas' ) {
+	$children = get_posts( array(
+		'post_type'      => 'page',
+		'post_status'    => 'publish',
+		'post_parent'    => $parent_id,
+		'posts_per_page' => -1,
+		'orderby'        => array( 'menu_order' => 'ASC', 'title' => 'ASC' ),
+	) );
+
+	if ( ! $children ) {
+		return;
+	}
+
+	$items = array();
+	$number = 1;
+	foreach ( $children as $child ) {
+		$intro = get_post_meta( $child->ID, '_codise_page_intro', true );
+		if ( ! $intro ) {
+			$intro = wp_trim_words( wp_strip_all_tags( $child->post_content ), 18 );
+		}
+		if ( ! $intro ) {
+			$intro = 'Conteudo recuperado do site institucional antigo.';
+		}
+
+		$items[] = array(
+			'number' => str_pad( (string) $number, 2, '0', STR_PAD_LEFT ),
+			'title'  => get_the_title( $child ),
+			'text'   => $intro,
+			'href'   => get_permalink( $child ),
+		);
+		$number++;
+	}
+	?>
+	<div class="section-title codise-subtitle">
+		<span>Navegacao</span>
+		<h2><?php echo esc_html( $title ); ?></h2>
+	</div>
+	<?php
+	codise_local_cards( $items );
+}
+
+function codise_local_page_intro_text( $page ) {
+	$intro = get_post_meta( $page->ID, '_codise_page_intro', true );
+	if ( ! $intro ) {
+		$intro = wp_trim_words( wp_strip_all_tags( $page->post_content ), 22 );
+	}
+	if ( ! $intro ) {
+		$children_count = count( get_posts( array(
+			'post_type'      => 'page',
+			'post_status'    => 'publish',
+			'post_parent'    => $page->ID,
+			'posts_per_page' => -1,
+			'fields'         => 'ids',
+		) ) );
+		$intro = $children_count ? $children_count . ' subpastas organizadas nesta area.' : 'Conteudo recuperado do site institucional antigo.';
+	}
+
+	return $intro;
+}
+
+function codise_local_transparency_tree( $parent_id ) {
+	$children = get_posts( array(
+		'post_type'      => 'page',
+		'post_status'    => 'publish',
+		'post_parent'    => $parent_id,
+		'posts_per_page' => -1,
+		'orderby'        => array( 'menu_order' => 'ASC', 'title' => 'ASC' ),
+	) );
+
+	if ( ! $children ) {
+		return;
+	}
+	?>
+	<div class="section-title codise-subtitle">
+		<span>Navegacao</span>
+		<h2>Pastas e subpastas de Transparencia</h2>
+		<p>Conteudo do site antigo reorganizado no layout atual, preservando as categorias e os agrupamentos internos.</p>
+	</div>
+	<div class="codise-folder-grid">
+		<?php foreach ( $children as $index => $child ) : ?>
+			<?php
+			$grandchildren = get_posts( array(
+				'post_type'      => 'page',
+				'post_status'    => 'publish',
+				'post_parent'    => $child->ID,
+				'posts_per_page' => -1,
+				'orderby'        => array( 'menu_order' => 'ASC', 'title' => 'ASC' ),
+			) );
+			?>
+			<section class="codise-folder-card" data-search-item>
+				<a class="codise-folder-main" href="<?php echo esc_url( get_permalink( $child ) ); ?>">
+					<span><?php echo esc_html( str_pad( (string) ( $index + 1 ), 2, '0', STR_PAD_LEFT ) ); ?></span>
+					<div>
+						<h3><?php echo esc_html( get_the_title( $child ) ); ?></h3>
+						<p><?php echo esc_html( codise_local_page_intro_text( $child ) ); ?></p>
+					</div>
+				</a>
+				<?php if ( $grandchildren ) : ?>
+					<div class="codise-folder-children">
+						<?php foreach ( $grandchildren as $grandchild ) : ?>
+							<a href="<?php echo esc_url( get_permalink( $grandchild ) ); ?>">
+								<?php echo esc_html( get_the_title( $grandchild ) ); ?>
+							</a>
+						<?php endforeach; ?>
+					</div>
+				<?php endif; ?>
+			</section>
+		<?php endforeach; ?>
+	</div>
+	<?php
+}
+
+function codise_local_render_news_archive() {
+	$category_slug = isset( $_GET['categoria'] ) ? sanitize_title( wp_unslash( $_GET['categoria'] ) ) : '';
+	$paged = isset( $_GET['pg'] ) ? max( 1, absint( $_GET['pg'] ) ) : 1;
+	$args = array(
+		'post_type'      => 'post',
+		'post_status'    => 'publish',
+		'posts_per_page' => 12,
+		'paged'          => $paged,
+		'orderby'        => 'date',
+		'order'          => 'DESC',
+	);
+
+	if ( $category_slug ) {
+		$args['category_name'] = $category_slug;
+	}
+
+	$query = new WP_Query( $args );
+	?>
+	<div class="section-title">
+		<span>Noticias</span>
+		<h2><?php echo esc_html( $category_slug ? 'Noticias em ' . ucwords( str_replace( '-', ' ', $category_slug ) ) : 'Todas as noticias' ); ?></h2>
+		<p>Publicacoes recuperadas do site antigo e exibidas no layout atual.</p>
+	</div>
+	<div class="codise-news-filters">
+		<a href="<?php echo esc_url( home_url( '/noticias/' ) ); ?>">Todas</a>
+		<?php foreach ( get_categories( array( 'hide_empty' => true ) ) as $category ) : ?>
+			<a href="<?php echo esc_url( home_url( '/noticias/?categoria=' . $category->slug ) ); ?>"><?php echo esc_html( $category->name ); ?></a>
+		<?php endforeach; ?>
+	</div>
+	<?php if ( $query->have_posts() ) : ?>
+		<div class="news-grid codise-news-archive-grid">
+			<?php while ( $query->have_posts() ) : ?>
+				<?php $query->the_post(); ?>
+				<article class="news-card" data-search-item>
+					<img src="<?php echo esc_url( codise_local_post_image_url( get_the_ID(), 'medium_large' ) ); ?>" alt="<?php the_title_attribute(); ?>">
+					<span class="news-tag"><?php echo esc_html( get_the_date( 'd/m/Y' ) ); ?></span>
+					<h3><?php the_title(); ?></h3>
+					<p><?php echo esc_html( wp_trim_words( get_the_excerpt() ?: wp_strip_all_tags( get_the_content() ), 22 ) ); ?></p>
+					<a href="<?php the_permalink(); ?>">Ler noticia</a>
+				</article>
+			<?php endwhile; ?>
+		</div>
+		<?php if ( $query->max_num_pages > 1 ) : ?>
+			<nav class="codise-pagination" aria-label="Paginacao de noticias">
+				<?php if ( $paged > 1 ) : ?>
+					<a href="<?php echo esc_url( add_query_arg( array_filter( array( 'categoria' => $category_slug, 'pg' => $paged - 1 ) ), home_url( '/noticias/' ) ) ); ?>">Anterior</a>
+				<?php endif; ?>
+				<span><?php echo esc_html( $paged . ' de ' . $query->max_num_pages ); ?></span>
+				<?php if ( $paged < $query->max_num_pages ) : ?>
+					<a href="<?php echo esc_url( add_query_arg( array_filter( array( 'categoria' => $category_slug, 'pg' => $paged + 1 ) ), home_url( '/noticias/' ) ) ); ?>">Proxima</a>
+				<?php endif; ?>
+			</nav>
+		<?php endif; ?>
+	<?php else : ?>
+		<p>Nenhuma noticia encontrada nesta categoria.</p>
+	<?php endif; ?>
+	<?php
+	wp_reset_postdata();
 }
 
 function codise_local_upload_list( $folder, $title ) {

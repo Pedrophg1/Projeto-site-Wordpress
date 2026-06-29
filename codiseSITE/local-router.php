@@ -47,6 +47,17 @@ if ($path === '/' || $path === '/index.php') {
 }
 
 $clean_path = trim($path, '/');
+if ($clean_path === 'noticias') {
+	require __DIR__ . '/wp-load.php';
+	global $wp_query;
+	$wp_query->is_home = false;
+	$wp_query->is_archive = true;
+	$wp_query->is_404 = false;
+	status_header(200);
+	include get_stylesheet_directory() . '/archive-news.php';
+	return true;
+}
+
 if (
 	$clean_path !== ''
 	&& !codise_str_contains($clean_path, '.')

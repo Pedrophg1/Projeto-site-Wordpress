@@ -33,38 +33,36 @@ if ( 'transparencia' === $kind || $transparency_category ) {
 		<section class="documents-section codise-content">
 			<?php
 			$codise_rendered_content = false;
-			while ( have_posts() ) :
-				the_post();
-				if ( trim( wp_strip_all_tags( get_the_content() ) ) ) :
-					$codise_rendered_content = true;
-					?>
-					<div class="codise-wp-content" data-search-item>
-						<?php the_content(); ?>
-					</div>
-					<?php
-				endif;
-			endwhile;
+			if ( 'transparencia' !== $kind ) {
+				while ( have_posts() ) :
+					the_post();
+					$codise_page_content = codise_local_prepare_legacy_content( get_post_field( 'post_content', get_the_ID() ) );
+					if ( trim( wp_strip_all_tags( $codise_page_content ) ) ) :
+						$codise_rendered_content = true;
+						?>
+						<div class="codise-wp-content" data-search-item>
+							<?php echo apply_filters( 'the_content', $codise_page_content ); ?>
+						</div>
+						<?php
+					endif;
+				endwhile;
 
-			if ( ! $codise_rendered_content && trim( wp_strip_all_tags( get_post_field( 'post_content', get_the_ID() ) ) ) ) :
-				?>
-				<div class="codise-wp-content" data-search-item>
-					<?php echo apply_filters( 'the_content', get_post_field( 'post_content', get_the_ID() ) ); ?>
-				</div>
-				<?php
-			endif;
+				if ( ! $codise_rendered_content ) {
+					$codise_page_content = codise_local_prepare_legacy_content( get_post_field( 'post_content', get_the_ID() ) );
+					if ( trim( wp_strip_all_tags( $codise_page_content ) ) ) :
+						?>
+						<div class="codise-wp-content" data-search-item>
+							<?php echo apply_filters( 'the_content', $codise_page_content ); ?>
+						</div>
+						<?php
+					endif;
+				}
+			}
 
 			if ( 'transparencia' === $kind ) {
-				codise_local_cards( array(
-					array( 'number' => '01', 'title' => 'Atos Normativos', 'text' => 'Normas, resolucoes, regimentos, estatutos e documentos institucionais.', 'href' => codise_local_page_by_path( 'atos-normativos' ) ),
-					array( 'number' => '02', 'title' => 'Balancetes Mensais', 'text' => 'Balancetes, demonstrativos e publicacoes financeiras.', 'href' => codise_local_page_by_path( 'balancetes-mensais' ) ),
-					array( 'number' => '03', 'title' => 'Diarias e Passagens', 'text' => 'Registro de deslocamentos, passagens e prestacao de contas.', 'href' => codise_local_page_by_path( 'diarias-e-passagens' ) ),
-					array( 'number' => '04', 'title' => 'Receitas', 'text' => 'Receita prevista, receita executada e pecas orcamentarias.', 'href' => codise_local_page_by_path( 'receita-executada' ) ),
-					array( 'number' => '05', 'title' => 'Repasses', 'text' => 'Registro de repasses ou transferencias.', 'href' => codise_local_page_by_path( 'registro-de-repasses-ou-transferencia' ) ),
-					array( 'number' => '06', 'title' => 'Relatorios fiscais', 'text' => 'Relatorio de gestao fiscal e execucao orcamentaria.', 'href' => codise_local_page_by_path( 'relatorio-resumido-da-execucao-orcamentaria' ) ),
-					array( 'number' => '07', 'title' => 'Cargos e salarios', 'text' => 'Classificacao de cargos, salarios, funcoes e gratificacoes.', 'href' => codise_local_page_by_path( 'classificacao-de-cargos-e-salarios' ) ),
-					array( 'number' => '08', 'title' => 'SIC Presencial', 'text' => 'Acesso a informacao e atendimento ao cidadao.', 'href' => codise_local_page_by_path( 'sic-presencial' ) ),
-				) );
+				codise_local_transparency_tree( get_the_ID() );
 			} elseif ( $transparency_category ) {
+				codise_local_child_page_cards( get_the_ID(), 'Subpaginas deste grupo' );
 				codise_local_transparency_documents( $transparency_category );
 			} elseif ( 'estrutura' === $kind ) {
 				codise_local_cards( array(

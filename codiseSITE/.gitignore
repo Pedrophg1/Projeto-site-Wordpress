@@ -1,5 +1,7 @@
 wp-content/uploads/
 codise.tar.gz
+backups/
+sitecodiseatualizado/
 
 # Local runtime/cache files
 .cache/

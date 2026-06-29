@@ -1008,6 +1008,83 @@ body.single main {
 }
 .codise-card p { margin: 0; color: var(--muted); }
 .codise-subtitle { margin: 18px 0 0; }
+.codise-folder-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.codise-folder-card {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-strong);
+}
+.codise-folder-main {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 16px;
+  color: inherit;
+}
+.codise-folder-main > span {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--codise-blue), var(--codise-cyan));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 950;
+}
+.codise-folder-main h3 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1.15;
+}
+.codise-folder-main p {
+  margin: 0;
+  color: var(--muted);
+}
+.codise-folder-children {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.codise-folder-children a,
+.codise-news-filters a,
+.codise-pagination a,
+.codise-pagination span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--codise-blue);
+  font-size: 13px;
+  font-weight: 900;
+}
+.codise-folder-children a:hover,
+.codise-news-filters a:hover,
+.codise-pagination a:hover {
+  border-color: rgba(0, 169, 232, 0.45);
+  background: rgba(0, 91, 171, 0.08);
+}
+.codise-news-filters,
+.codise-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.codise-news-archive-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .codise-directory-page {
   display: grid;
   gap: 30px;
@@ -1279,6 +1356,7 @@ body.is-zoom-open {
   .news-grid,
   .services-grid,
   .codise-card-grid,
+  .codise-folder-grid,
   .split-section,
   .transparency-section { grid-template-columns: 1fr; }
   .hero-slide-main { min-height: 480px; }

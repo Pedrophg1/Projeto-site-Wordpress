@@ -4,17 +4,57 @@ $nav = array(
 		'label' => 'A CODISE',
 		'href'  => home_url( '/a-codise/' ),
 		'items' => array(
-			array( 'label' => 'Historia', 'href' => home_url( '/historia/' ) ),
-			array( 'label' => 'Missao e visao', 'href' => home_url( '/missao-e-visao/' ) ),
-			array( 'label' => 'Estrutura administrativa', 'href' => home_url( '/estrutura-administrativa/' ) ),
+			array( 'label' => 'Historia', 'href' => codise_local_page_by_path( 'historia' ) ),
+			array( 'label' => 'Missao e visao', 'href' => codise_local_page_by_path( 'missao-e-visao' ) ),
+			array( 'label' => 'Estrutura administrativa', 'href' => codise_local_page_by_path( 'estrutura-administrativa' ) ),
 		),
 	),
-	array( 'label' => 'INVESTIDOR', 'href' => home_url( '/apoio-ao-investidor/' ), 'items' => array( 'Atendimento', 'Incentivos', 'Projetos' ) ),
+	array(
+		'label' => 'INVESTIDOR',
+		'href'  => home_url( '/apoio-ao-investidor/' ),
+		'items' => array(
+			array( 'label' => 'Por que investir', 'href' => codise_local_page_by_path( 'por-que-investir-em-sergipe' ) ),
+			array( 'label' => 'Areas de investimento', 'href' => codise_local_page_by_path( 'setores-economicos' ) ),
+			array( 'label' => 'Infraestrutura', 'href' => codise_local_page_by_path( 'infraestrutura' ) ),
+		),
+	),
 	array( 'label' => 'NOTICIAS', 'href' => '#noticias', 'items' => array( 'Institucional', 'Eventos', 'Comunicados' ) ),
-	array( 'label' => 'SERVICOS', 'href' => home_url( '/servicos/' ), 'items' => array( 'Processos', 'Licitacoes', 'Ouvidoria' ) ),
-	array( 'label' => 'TRANSPARENCIA', 'href' => home_url( '/transparencia/' ), 'items' => array( 'Documentos', 'Contratos', 'Relatorios' ) ),
-	array( 'label' => 'LICITACOES', 'href' => home_url( '/licitacoes/' ), 'items' => array( 'Consulta', 'Contratos', 'Inexigibilidades' ) ),
-	array( 'label' => 'INTRANET', 'href' => home_url( '/intranet/' ), 'items' => array( 'Publicacoes', 'Protocolos', 'QR' ) ),
+	array(
+		'label' => 'SERVICOS',
+		'href'  => home_url( '/servicos/' ),
+		'items' => array(
+			array( 'label' => 'Fale conosco', 'href' => codise_local_page_by_path( 'fale-conosco' ) ),
+			array( 'label' => 'Perguntas frequentes', 'href' => codise_local_page_by_path( 'perguntas-frequentes' ) ),
+			array( 'label' => 'Acompanhamento', 'href' => codise_local_page_by_path( 'acompanhamento-de-solicitacao' ) ),
+		),
+	),
+	array(
+		'label' => 'TRANSPARENCIA',
+		'href'  => home_url( '/transparencia/' ),
+		'items' => array(
+			array( 'label' => 'Atos normativos', 'href' => codise_local_page_by_path( 'atos-normativos' ) ),
+			array( 'label' => 'Balancetes', 'href' => codise_local_page_by_path( 'balancetes-mensais' ) ),
+			array( 'label' => 'Relatorios e SIC', 'href' => codise_local_page_by_path( 'relatorio-resumido-da-execucao-orcamentaria' ) ),
+		),
+	),
+	array(
+		'label' => 'LICITACOES',
+		'href'  => home_url( '/licitacoes/' ),
+		'items' => array(
+			array( 'label' => 'Consulta', 'href' => codise_local_page_by_path( 'consulta-de-licitacoes' ) ),
+			array( 'label' => 'Inexigibilidades', 'href' => codise_local_page_by_path( 'inexigibilidades' ) ),
+			array( 'label' => 'Documentos', 'href' => home_url( '/licitacoes/#documentos' ) ),
+		),
+	),
+	array(
+		'label' => 'INTRANET',
+		'href'  => home_url( '/intranet/' ),
+		'items' => array(
+			array( 'label' => 'Publicacoes', 'href' => site_url( '/publicacoes/login.php' ) ),
+			array( 'label' => 'Protocolos', 'href' => site_url( '/protocolo/protocolo.php' ) ),
+			array( 'label' => 'QR', 'href' => site_url( '/QR/get.php' ) ),
+		),
+	),
 );
 $banner_codise = content_url('uploads/2019/07/codise-1-940x400.png');
 $documents = array(
